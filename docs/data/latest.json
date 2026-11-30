@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T12:15:49.715Z",
+  "checkedAt": "2026-11-30T14:04:06.808Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -94,8 +94,8 @@
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.32.2",
-      "publishedAt": "2026-11-27T16:55:51.270Z",
+      "version": "11.35.0",
+      "publishedAt": "2026-11-30T13:16:40.216Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
