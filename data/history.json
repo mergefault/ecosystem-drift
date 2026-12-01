@@ -1320,5 +1320,23 @@
         "to": "11.35.0"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-01T21:39:14.818Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "playwright",
+        "type": "patch",
+        "from": "1.65.1",
+        "to": "1.65.2"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.35.0",
+        "to": "11.35.2"
+      }
+    ]
   }
 ]
