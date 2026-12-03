@@ -1338,5 +1338,29 @@
         "to": "11.35.2"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-03T02:45:23.755Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "next",
+        "type": "minor",
+        "from": "16.4.6",
+        "to": "16.5.0"
+      },
+      {
+        "package": "vite",
+        "type": "patch",
+        "from": "8.4.0",
+        "to": "8.4.1"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "minor",
+        "from": "11.35.2",
+        "to": "11.36.0"
+      }
+    ]
   }
 ]
