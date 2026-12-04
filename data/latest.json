@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T02:45:23.755Z",
+  "checkedAt": "2026-12-04T04:37:00.870Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -59,8 +59,8 @@
       "license": "MIT"
     },
     "prettier": {
-      "version": "3.10.1",
-      "publishedAt": "2026-11-12T07:06:22.298Z",
+      "version": "3.10.2",
+      "publishedAt": "2026-12-03T08:35:33.572Z",
       "node": ">=14",
       "deprecated": null,
       "license": "MIT"
@@ -94,8 +94,8 @@
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.36.0",
-      "publishedAt": "2026-12-02T16:03:47.986Z",
+      "version": "11.36.2",
+      "publishedAt": "2026-12-03T18:33:41.212Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
