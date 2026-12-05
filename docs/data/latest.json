@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T04:37:00.870Z",
+  "checkedAt": "2026-12-05T12:19:03.582Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -87,15 +87,15 @@
       "license": "MIT"
     },
     "@tanstack/react-query": {
-      "version": "5.108.4",
-      "publishedAt": "2026-11-23T13:20:10.775Z",
+      "version": "5.108.5",
+      "publishedAt": "2026-12-05T12:00:41.182Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.36.2",
-      "publishedAt": "2026-12-03T18:33:41.212Z",
+      "version": "11.36.4",
+      "publishedAt": "2026-12-05T08:51:52.816Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
