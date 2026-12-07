@@ -1422,5 +1422,23 @@
         "to": "11.36.5"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-07T13:54:44.187Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "next",
+        "type": "patch",
+        "from": "16.5.0",
+        "to": "16.5.1"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.36.5",
+        "to": "11.36.7"
+      }
+    ]
   }
 ]
