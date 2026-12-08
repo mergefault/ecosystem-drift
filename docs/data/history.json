@@ -1440,5 +1440,29 @@
         "to": "11.36.7"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-08T14:42:36.668Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "vite",
+        "type": "patch",
+        "from": "8.4.1",
+        "to": "8.4.2"
+      },
+      {
+        "package": "@tanstack/react-query",
+        "type": "patch",
+        "from": "5.108.6",
+        "to": "5.108.7"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.36.7",
+        "to": "11.36.8"
+      }
+    ]
   }
 ]
