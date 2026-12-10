@@ -1469,5 +1469,17 @@
     "checkedAt": "2026-12-09T17:05:33.906Z",
     "packageCount": 16,
     "changes": []
+  },
+  {
+    "checkedAt": "2026-12-10T18:38:05.391Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.36.8",
+        "to": "11.36.9"
+      }
+    ]
   }
 ]
