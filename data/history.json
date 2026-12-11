@@ -1481,5 +1481,35 @@
         "to": "11.36.9"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-11T19:54:13.365Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "playwright",
+        "type": "minor",
+        "from": "1.65.2",
+        "to": "1.66.0"
+      },
+      {
+        "package": "eslint",
+        "type": "minor",
+        "from": "10.16.0",
+        "to": "10.17.0"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.36.9",
+        "to": "11.36.12"
+      },
+      {
+        "package": "fastify",
+        "type": "patch",
+        "from": "5.12.8",
+        "to": "5.12.9"
+      }
+    ]
   }
 ]

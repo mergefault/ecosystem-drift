@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T18:38:05.391Z",
+  "checkedAt": "2026-12-11T19:54:13.365Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -45,15 +45,15 @@
       "license": "MIT"
     },
     "playwright": {
-      "version": "1.65.2",
-      "publishedAt": "2026-12-01T17:53:45.463Z",
+      "version": "1.66.0",
+      "publishedAt": "2026-12-10T19:53:14.919Z",
       "node": ">=20",
       "deprecated": null,
       "license": "Apache-2.0"
     },
     "eslint": {
-      "version": "10.16.0",
-      "publishedAt": "2026-11-27T16:23:21.440Z",
+      "version": "10.17.0",
+      "publishedAt": "2026-12-11T19:40:36.107Z",
       "node": "^20.19.0 || ^22.13.0 || >=24",
       "deprecated": null,
       "license": "MIT"
@@ -94,8 +94,8 @@
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.36.9",
-      "publishedAt": "2026-12-09T21:10:44.559Z",
+      "version": "11.36.12",
+      "publishedAt": "2026-12-11T16:06:45.505Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
@@ -108,8 +108,8 @@
       "license": "MIT"
     },
     "fastify": {
-      "version": "5.12.8",
-      "publishedAt": "2026-11-02T10:46:39.236Z",
+      "version": "5.12.9",
+      "publishedAt": "2026-12-11T11:19:02.392Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
