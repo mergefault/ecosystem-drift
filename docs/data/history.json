@@ -1511,5 +1511,17 @@
         "to": "5.12.9"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-12T18:38:02.761Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.36.12",
+        "to": "11.36.14"
+      }
+    ]
   }
 ]
