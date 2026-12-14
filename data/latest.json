@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T18:05:55.882Z",
+  "checkedAt": "2026-12-14T19:45:11.185Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -31,8 +31,8 @@
       "license": "Apache-2.0"
     },
     "vite": {
-      "version": "8.4.2",
-      "publishedAt": "2026-12-08T08:02:45.290Z",
+      "version": "8.4.3",
+      "publishedAt": "2026-12-14T09:25:51.959Z",
       "node": "^20.19.0 || >=22.12.0",
       "deprecated": null,
       "license": "MIT"
@@ -59,8 +59,8 @@
       "license": "MIT"
     },
     "prettier": {
-      "version": "3.10.2",
-      "publishedAt": "2026-12-03T08:35:33.572Z",
+      "version": "3.10.3",
+      "publishedAt": "2026-12-14T03:00:08.820Z",
       "node": ">=14",
       "deprecated": null,
       "license": "MIT"
@@ -94,8 +94,8 @@
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.36.14",
-      "publishedAt": "2026-12-12T13:13:51.220Z",
+      "version": "11.36.15",
+      "publishedAt": "2026-12-13T23:15:51.466Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
