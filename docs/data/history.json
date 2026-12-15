@@ -1552,5 +1552,35 @@
         "to": "11.36.15"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-15T23:31:23.513Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "next",
+        "type": "patch",
+        "from": "16.5.1",
+        "to": "16.5.2"
+      },
+      {
+        "package": "vite",
+        "type": "patch",
+        "from": "8.4.3",
+        "to": "8.4.4"
+      },
+      {
+        "package": "turbo",
+        "type": "patch",
+        "from": "2.11.14",
+        "to": "2.11.15"
+      },
+      {
+        "package": "fastify",
+        "type": "patch",
+        "from": "5.12.9",
+        "to": "5.12.10"
+      }
+    ]
   }
 ]
