@@ -1594,5 +1594,23 @@
         "to": "2.11.16"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-17T10:12:26.377Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "next",
+        "type": "patch",
+        "from": "16.5.2",
+        "to": "16.5.3"
+      },
+      {
+        "package": "turbo",
+        "type": "patch",
+        "from": "2.11.16",
+        "to": "2.11.17"
+      }
+    ]
   }
 ]
