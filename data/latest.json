@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T10:12:26.377Z",
+  "checkedAt": "2026-12-18T09:53:29.841Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -24,8 +24,8 @@
       "license": "MIT"
     },
     "typescript": {
-      "version": "7.0.2",
-      "publishedAt": "2026-07-08T15:55:18.431Z",
+      "version": "7.1.2",
+      "publishedAt": "2026-12-17T21:07:07.951Z",
       "node": ">=16.20.0",
       "deprecated": null,
       "license": "Apache-2.0"
@@ -45,8 +45,8 @@
       "license": "MIT"
     },
     "playwright": {
-      "version": "1.66.0",
-      "publishedAt": "2026-12-10T19:53:14.919Z",
+      "version": "1.66.1",
+      "publishedAt": "2026-12-17T23:43:04.519Z",
       "node": ">=20",
       "deprecated": null,
       "license": "Apache-2.0"
@@ -87,15 +87,15 @@
       "license": "MIT"
     },
     "@tanstack/react-query": {
-      "version": "5.108.7",
-      "publishedAt": "2026-12-08T08:32:09.611Z",
+      "version": "5.108.8",
+      "publishedAt": "2026-12-17T14:59:06.332Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"
     },
     "@trpc/server": {
-      "version": "11.36.15",
-      "publishedAt": "2026-12-13T23:15:51.466Z",
+      "version": "11.37.1",
+      "publishedAt": "2026-12-17T23:22:31.203Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"

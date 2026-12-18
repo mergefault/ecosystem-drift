@@ -1612,5 +1612,35 @@
         "to": "2.11.17"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-18T09:53:29.841Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "typescript",
+        "type": "minor",
+        "from": "7.0.2",
+        "to": "7.1.2"
+      },
+      {
+        "package": "playwright",
+        "type": "patch",
+        "from": "1.66.0",
+        "to": "1.66.1"
+      },
+      {
+        "package": "@tanstack/react-query",
+        "type": "patch",
+        "from": "5.108.7",
+        "to": "5.108.8"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "minor",
+        "from": "11.36.15",
+        "to": "11.37.1"
+      }
+    ]
   }
 ]
