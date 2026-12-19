@@ -1642,5 +1642,23 @@
         "to": "11.37.1"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-19T09:28:29.756Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "@tanstack/react-query",
+        "type": "patch",
+        "from": "5.108.8",
+        "to": "5.108.9"
+      },
+      {
+        "package": "@trpc/server",
+        "type": "patch",
+        "from": "11.37.1",
+        "to": "11.37.2"
+      }
+    ]
   }
 ]
