@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T10:57:01.873Z",
+  "checkedAt": "2026-12-22T10:33:01.343Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -80,8 +80,8 @@
       "license": "MIT"
     },
     "zustand": {
-      "version": "5.1.0",
-      "publishedAt": "2026-11-06T14:07:48.019Z",
+      "version": "5.1.1",
+      "publishedAt": "2026-12-22T03:47:40.480Z",
       "node": ">=12.20.0",
       "deprecated": null,
       "license": "MIT"
