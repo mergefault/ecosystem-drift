@@ -1723,5 +1723,17 @@
         "to": "5.108.10"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-27T10:33:34.452Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "@tanstack/react-query",
+        "type": "patch",
+        "from": "5.108.10",
+        "to": "5.108.11"
+      }
+    ]
   }
 ]
