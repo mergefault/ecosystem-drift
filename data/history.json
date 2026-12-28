@@ -1735,5 +1735,17 @@
         "to": "5.108.11"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-28T11:58:59.596Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "@tanstack/react-query",
+        "type": "minor",
+        "from": "5.108.11",
+        "to": "5.109.0"
+      }
+    ]
   }
 ]
