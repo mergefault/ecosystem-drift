@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T11:58:59.596Z",
+  "checkedAt": "2026-12-29T11:23:19.360Z",
   "packages": {
     "react": {
       "version": "19.3.1",
@@ -66,8 +66,8 @@
       "license": "MIT"
     },
     "turbo": {
-      "version": "2.11.17",
-      "publishedAt": "2026-12-17T03:45:48.940Z",
+      "version": "2.11.18",
+      "publishedAt": "2026-12-28T22:22:12.809Z",
       "node": null,
       "deprecated": null,
       "license": "MIT"

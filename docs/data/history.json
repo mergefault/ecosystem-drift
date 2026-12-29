@@ -1747,5 +1747,17 @@
         "to": "5.109.0"
       }
     ]
+  },
+  {
+    "checkedAt": "2026-12-29T11:23:19.360Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "turbo",
+        "type": "patch",
+        "from": "2.11.17",
+        "to": "2.11.18"
+      }
+    ]
   }
 ]
