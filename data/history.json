@@ -1764,5 +1764,17 @@
     "checkedAt": "2026-12-30T10:58:52.376Z",
     "packageCount": 16,
     "changes": []
+  },
+  {
+    "checkedAt": "2026-12-31T11:20:09.610Z",
+    "packageCount": 16,
+    "changes": [
+      {
+        "package": "turbo",
+        "type": "patch",
+        "from": "2.11.18",
+        "to": "2.11.19"
+      }
+    ]
   }
 ]
